@@ -2,7 +2,7 @@
 
 **Show your DeepSeek account balance right above the account row in the DSH sidebar.**
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](./LICENSE)
 [![DeepSeek Harness](https://img.shields.io/badge/DeepSeek%20Harness-0.2.x-4d6bfe)](./package.json)
 [![Node](https://img.shields.io/badge/Node-%5E22.19%20%7C%7C%20%3E%3D24-339933?logo=nodedotjs&logoColor=white)](./package.json)
 [![Version](https://img.shields.io/github/package-json/v/ECHOUniverse/dsh-balance)](./package.json)
@@ -219,7 +219,7 @@ PR, and keep the row's alignment with the account row covered by the smoke test.
 
 ## License
 
-[MIT](./LICENSE) © ECHOUniverse
+[MITNC-1.0](./LICENSE) © ECHOUniverse
 
 ## Disclaimer
 
@@ -426,7 +426,7 @@ window.__ModuleLoader__.load({
 
 ## 许可证
 
-[MIT](./LICENSE) © ECHOUniverse
+[MITNC-1.0](./LICENSE) © ECHOUniverse
 
 ## 声明
 
