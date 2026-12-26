@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: LicenseRef-MITNC-1.1
+// Rights-Reserved: TDM reserved under EU 2019/790 Art. 4(3), subject to LICENSE
 /**
  * Identities and timings shared by the client entry, the controller and the
  * injected stylesheet. Kept in one place so the slot ids, cache key namespace and

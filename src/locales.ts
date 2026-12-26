@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: LicenseRef-MITNC-1.1
+// Rights-Reserved: TDM reserved under EU 2019/790 Art. 4(3), subject to LICENSE
 /**
  * Locale dictionaries for the balance row, its tooltip and the row's
  * configuration page. Simplified Chinese is the key-set source of truth; English
