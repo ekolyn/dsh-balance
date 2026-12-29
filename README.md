@@ -5,7 +5,7 @@
 [![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](./LICENSE)
 [![DeepSeek Harness](https://img.shields.io/badge/DeepSeek%20Harness-0.2.x-4d6bfe)](./package.json)
 [![Node](https://img.shields.io/badge/Node-%5E22.19%20%7C%7C%20%3E%3D24-339933?logo=nodedotjs&logoColor=white)](./package.json)
-[![Version](https://img.shields.io/github/package-json/v/ECHOUniverse/dsh-balance)](./package.json)
+[![Version](https://img.shields.io/github/package-json/v/ekolyn/dsh-balance)](./package.json)
 
 **English** · [中文](#中文)
 
@@ -54,7 +54,7 @@ appears in the plugin manager as **DeepSeek Balance**.
 This is a **local** plugin: it is installed from a checkout, not from npm.
 
 ```sh
-git clone https://github.com/ECHOUniverse/dsh-balance.git
+git clone https://github.com/ekolyn/dsh-balance.git
 cd dsh-balance
 pnpm install
 pnpm build
@@ -219,7 +219,7 @@ PR, and keep the row's alignment with the account row covered by the smoke test.
 
 ## License
 
-[MITNC-1.1](./LICENSE) © ECHOUniverse
+[MITNC-1.1](./LICENSE) © ekolyn
 
 ## Disclaimer
 
@@ -270,7 +270,7 @@ risk.
 这是**本地安装**插件：从代码检出安装，不发布到 npm。
 
 ```sh
-git clone https://github.com/ECHOUniverse/dsh-balance.git
+git clone https://github.com/ekolyn/dsh-balance.git
 cd dsh-balance
 pnpm install
 pnpm build
@@ -426,7 +426,7 @@ window.__ModuleLoader__.load({
 
 ## 许可证
 
-[MITNC-1.1](./LICENSE) © ECHOUniverse
+[MITNC-1.1](./LICENSE) © ekolyn
 
 ## 声明
 

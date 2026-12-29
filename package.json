@@ -5,11 +5,11 @@
   "description": "DeepSeek 账户余额显示在 DSH 侧边栏账户行上方（客户端插件）",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/ECHOUniverse/dsh-balance.git"
+    "url": "git+https://github.com/ekolyn/dsh-balance.git"
   },
-  "homepage": "https://github.com/ECHOUniverse/dsh-balance#readme",
+  "homepage": "https://github.com/ekolyn/dsh-balance#readme",
   "bugs": {
-    "url": "https://github.com/ECHOUniverse/dsh-balance/issues"
+    "url": "https://github.com/ekolyn/dsh-balance/issues"
   },
   "keywords": [
     "dsh",
